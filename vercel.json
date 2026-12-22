@@ -1,0 +1,27 @@
+{
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": ".",
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/keen-home-demo/",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/keen-home-demo/assets/:file",
+      "destination": "/assets/:file"
+    },
+    {
+      "source": "/keen-home-demo/:file(card.png|keen.svg|manifest.webmanifest|theme.js)",
+      "destination": "/:file"
+    },
+    {
+      "source": "/keen-home-demo/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

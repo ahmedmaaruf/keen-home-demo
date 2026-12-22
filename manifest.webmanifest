@@ -1,0 +1,9 @@
+{
+  "name": "Keen Home",
+  "short_name": "Keen",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2D4BFF",
+  "icons": [{ "src": "keen.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

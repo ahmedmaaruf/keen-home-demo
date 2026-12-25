@@ -1,1 +1,0 @@
-export{t as Money,n as newInvoice}from"./money-sF7oXSDC.js";
